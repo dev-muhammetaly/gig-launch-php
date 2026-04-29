@@ -1,12 +1,58 @@
-# GigLaunch — Setup Guide for XAMPP
+# 🚀 GigLaunch — PHP Job Board Platform
 
-## Project Overview
-GigLaunch is a PHP/MySQL job board platform with three user roles:
-- **Worker** — browse & apply for jobs
-- **Employer** — post jobs & manage applications
-- **Admin** — full system oversight
+A professional, full-stack job board platform built with PHP and MySQL. GigLaunch connects skilled workers with employers, featuring role-based dashboards, secure authentication, and a modern, responsive interface.
+
+## 📸 Screenshots
+
+> _Add screenshots here by dragging images into this README on GitHub_
+
+## ✨ Key Features
+- **Three Specialized Roles:** Worker, Employer, and Admin dashboards.
+- **Secure Authentication:** Password hashing (bcrypt) and session management.
+- **Job Management:** Post, edit, and delete job listings with real-time status updates.
+- **Application Tracking:** Workers can apply for jobs and track their application status.
+- **Admin Control:** Full oversight of users, jobs, and applications.
+- **Security First:** MySQLi prepared statements (SQLi protection) and `htmlspecialchars` (XSS protection).
+
+## 🛠️ Tech Stack
+- **Backend:** PHP 8.x
+- **Database:** MySQL
+- **Frontend:** HTML5, CSS3 (Modern Flexbox/Grid), JavaScript
+- **Server:** XAMPP / Apache
+
+## 🚀 Getting Started
+
+### Prerequisites
+- XAMPP or any PHP/MySQL local server environment.
+
+### Setup
+
+1. **Clone the Repo**
+   ```bash
+   git clone https://github.com/dev-muhammetaly/gig-launch-php.git
+   cd gig-launch-php
+   ```
+
+2. **Database Setup**
+   - Open phpMyAdmin and create a database named `giglaunch`.
+   - Import the `giglaunch.sql` file provided in the root directory.
+
+3. **Configure Database**
+   - Rename `config/db.sample.php` to `config/db.php`.
+   - Update the database credentials to match your local setup.
+
+4. **Run the App**
+   - Move the folder to your `htdocs` directory.
+   - Access it via `http://localhost/gig-launch-php/`.
+
+## 👨‍💻 Author
+
+**Muhammetaly Annageldiyew**  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammetaly-annageldiyew-497608351)
 
 ---
+
+## 📄 Full Setup Guide (Original)
 
 ## Step 1 — Install XAMPP
 Download and install XAMPP from https://www.apachefriends.org
