@@ -1,0 +1,10 @@
+# Database configuration
+config/db.php
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
